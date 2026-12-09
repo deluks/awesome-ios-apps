@@ -57,6 +57,8 @@
 
 ## Reading
 
+- [JLPT Read](https://apps.apple.com/app/id6831105301) - Japanese graded reading stories (JLPT N5–N1) with toggleable furigana, story audio, tap-to-lookup dictionary, and 6-language translations. ![][iphone]![][ipad] ![][iap]
+
 - [PDF Expert](https://apps.apple.com/de/app/pdf-expert-7-pdf-editor/id743974925) - A  PDF powerhouse on iOS with extensive options for reading, annotating and even editing PDFs. ![][iphone]![][ipad] ![][subscription]
 
 - [Reeder](https://apps.apple.com/de/app/reeder-4/id1449412357) - Elegant feed reader with support for many sync services (including self-hosted ones). ![][iphone]![][ipad]
