@@ -25,6 +25,10 @@
 
 ## Multimedia
 
+- [CueLens](https://apps.apple.com/us/app/cuelens-floating-teleprompter/id6846530198) - Floating Picture-in-Picture teleprompter with on-device voice-follow and 4K recording with auto-synced captions. ![][iphone]![][ipad] ![][iap]
+
+- [MeowChat](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971) - AI-assisted cat meow translator, interactive cat soundboard and daily cat mood journal. ![][iphone]![][ipad] ![][iap]
+
 - [Darkroom](https://apps.apple.com/de/app/darkroom-photo-video-editor/id953286746) -  Photo and video editor with an easy to use interface, yet including many powerful tools. ![][iphone]![][ipad] ![][subscription]
 
 - [Infuse 6](https://apps.apple.com/de/app/infuse-6/id1136220934) - Powerful video player and library, that fetches metadata for movies and TV shows automatically. ![][iphone]![][ipad]![][tv] ![][subscription]
@@ -34,6 +38,8 @@
 - [Pixelmator Photo](https://apps.apple.com/de/app/pixelmator-photo/id1444636541) - Photo editor with powerful tools to adjust your photos. ![][ipad]
 
 ## Productivity
+
+- [VeloSign](https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528) - Private on-device PDF signer, form filler, scanner and local Wi-Fi transfer with SHA-256 certificates. ![][iphone]![][ipad] ![][iap]
 
 - [1Blocker](https://apps.apple.com/de/app/1blocker-for-safari/id1365531024) - Blocking ads and trackers, with many predefined rules and the option to define custom ones. ![][iphone]![][ipad] ![][subscription]
 
