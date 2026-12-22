@@ -49,6 +49,8 @@
 
 - [ScanPro](https://apps.apple.com/de/app/scanpro-app-docs-pdf-ocr/id834854351) - Née "Scanbot", fast document scanner with extensive integration of cloud services. ![][iphone]![][ipad] ![][subscription]
 
+- [Sidefill Clear](https://apps.apple.com/app/id6848483855) - Blocks ad scripts, ad images, and trackers in Safari with bundled on-device EasyList and EasyPrivacy rules, and lays out phone-width pages across the full iPhone Duo outer display. ![][iphone] ![][subscription]
+
 - [Supershift](https://itunes.apple.com/app/supershift/id1104165041?mt=8) - Calendar app for managing shift working schedules. ![][iphone]![][ipad]![][watch] ![][iap]
 
 - [Things](https://apps.apple.com/de/app/things-3/id904237743) - Beautiful and simple, yet powerful task manager. ![][iphone]![][watch]
