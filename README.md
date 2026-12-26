@@ -20,6 +20,8 @@
 
 ## Health
 
+- [GroggyBye](https://apps.apple.com/us/app/groggybye-light-sleep-alarm/id6839351678) - Alarm that wakes you in light sleep, using live heart rate from a WHOOP, Garmin or Bluetooth chest strap. Free, no account. ![][iphone]
+
 - [Pillow](https://apps.apple.com/de/app/pillow-automatic-sleep-tracker/id878691772) - Track the quality and duration of your sleep automatically. ![][iphone]![][ipad]![][watch] ![][iap]
 
 
