@@ -29,6 +29,8 @@
 
 - [Infuse 6](https://apps.apple.com/de/app/infuse-6/id1136220934) - Powerful video player and library, that fetches metadata for movies and TV shows automatically. ![][iphone]![][ipad]![][tv] ![][subscription]
 
+- [Lumen](https://apps.apple.com/app/id6846737192) - Photo cleaner and storage manager: finds duplicates, similar and blurry shots, fixes wrong photo dates, cleans up screenshots and receipts. ![][iphone]![][ipad] ![][subscription]
+
 - [Overcast](https://apps.apple.com/de/app/overcast/id888422857) - Podcast player for podcast enthusiasts, including powerful features like Smart Speed and Voice Boost. ![][iphone]![][ipad]![][watch] ![][subscription]
 
 - [Pixelmator Photo](https://apps.apple.com/de/app/pixelmator-photo/id1444636541) - Photo editor with powerful tools to adjust your photos. ![][ipad]
