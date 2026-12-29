@@ -34,6 +34,7 @@
 - [Pixelmator Photo](https://apps.apple.com/de/app/pixelmator-photo/id1444636541) - Photo editor with powerful tools to adjust your photos. ![][ipad]
 
 ## Productivity
+- [TrueVial: Bubble Level Tool](https://apps.apple.com/us/app/truevial-bubble-level-tool/id6852155103) - 12-in-1 precision iPhone bubble level, laser, 2D/3D angle finder, metal detector & ruler. Zero ads.
 
 - [1Blocker](https://apps.apple.com/de/app/1blocker-for-safari/id1365531024) - Blocking ads and trackers, with many predefined rules and the option to define custom ones. ![][iphone]![][ipad] ![][subscription]
 
